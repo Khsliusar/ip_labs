@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab4</title>
+</head>
+
+<body>
+    <header>
+        <h1>Student Card FORM</h1>
+    </header>
+
+    <section>
+        <h2>Personal Information</h2>
+        <fieldset>
+            <legend>Provide your details</legend>
+            Full Name: <input type = "text" placeholder="Enter your full name" required><br>
+            <p>Email: <input type="email" placeholder="Enter your email" required></p>
+            <p>Password: <input type="password" placeholder="Enter a password" required></p>
+            <p>Age: <input type="number" placeholder="Enter your age" maxlength="2" required></p>
+            <p>Date of Birth: <input type="date" required></p>
+            <p>Gender: 
+            <p><input type="radio" name="gender" value="male"> Male</p>
+            <p><input type="radio" name="gender" value="female" > Female</p>
+            <p><input type="radio" name="gender" value="other"> Other</p></p>
+            <p>Languages Known: 
+                <p><input type="checkbox" name="terms" required> English</p>
+                <p><input type="checkbox" name="terms" required> Spanish</p>
+                <p><input type="checkbox" name="terms" required> French</p>
+            </p>
+            <p>Country: 
+                <select name="country" required>
+                    <option value="">Select your country</option>
+                    <option value="us">United States</option>
+                    <option value="ca">Canada</option>
+                    <option value="uk">United Kingdom</option>
+                    <option value="au">Australia</option>
+                    <option value="uk">Ukraine</option>
+                </select>
+            </p>
+        </fieldset>
+    </section>
+    
+    <h2>College Subjects</h2>
+    <fieldset>
+        <legend>Select your subjects</legend>
+        <p>Choose your subjects:</p>
+            <select name="subjects" multiple required>
+                <option value="math">Mathematics</option>
+                <option value="computer science">Computer Science</option>
+                <option value="physics">Physics</option>
+                <option value="chemistry">Chemistry</option>
+                <option value="english">English</option>
+            </select>
+        <p>Rate your interest in Computer Science: <input type="range" name="grade" min="0" max="100" required></p>
+    </fieldset>
+    <section>
+
+        <h2>Skills Assessment</h2>
+        <fieldset>
+            <legend>Access your skills</legend>
+            <p>Describe your skills:</p>
+            <textarea name="skills" rows="4" cols="50" placeholder="List your skills here..." required></textarea>
+            <p>Upload your resume: <input type="file" name="resume" required></p>
+            <p>Pick your favorite color: <input type="color" name="color" required></p>
+            <p>Preferred study time: <input type="time" name="study_time" required></p>
+            <p><input type="submit" value="Submit Survey"></p>
+        </fieldset>
+        <section>
+
+            <footer>
+                <p>&copy; Student card by Sliusar Christina. All rights reserved.</p>
+            </footer>
+        </body>
