@@ -1,0 +1,99 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+header { background-color: #333; }
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+nav li { margin: 10px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+
+main { max-width: 960px; margin: 0 auto; padding: 0 10px; }
+section {
+  margin: 20px 0;
+  padding: 20px;
+  line-height: 1.6;
+  background: white;
+}
+h1, h2 { color: #0654b3; margin-top: 0; }
+
+.card { display: flex; align-items: center; margin-bottom: 20px; }
+.card img { width: 150px; height: auto; margin-right: 20px; border-radius: 5px; }
+.card h3, .card p { margin: 0; }
+
+#categories ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+#categories a { color: #0654b3; text-decoration: none; }
+#categories a:hover, #categories a:focus-visible { text-decoration: underline; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; border: 1px solid #ccc; text-align: left; }
+th { background-color: #333; color: white; }
+
+form { display: flex; flex-direction: column; }
+label, input, textarea, form button { margin-top: 10px; }
+input, textarea { padding: 10px; font: inherit; border: 1px solid #767676; }
+
+button {
+  padding: 10px 20px;
+  font: inherit;
+  color: white;
+  background-color: #0654b3;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover { background-color: #043b7e; }
+:focus-visible { outline: 3px solid #f2b134; outline-offset: 2px; }
+
+.pulse { animation: pulse 2s infinite; }
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+footer { text-align: center; padding: 10px; background: #333; color: white; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus {
+  width: auto;
+  height: auto;
+  clip-path: none;
+  padding: 10px;
+  background: white;
+  z-index: 1;
+}
+
+@media (max-width: 500px) {
+  .card { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pulse { animation: none; }
+}
