@@ -1,0 +1,87 @@
+@use 'sass:map';
+
+$primary-color: #002b5c;
+$secondary-color: #e8eef6;
+$text-color: #222;
+$font-size-base: 16px;
+$font-size-large: 22px;
+$breakpoints: (mobile: 576px, tablet: 768px, desktop: 1024px);
+
+@mixin respond-to($breakpoint) {
+  @if map.has-key($breakpoints, $breakpoint) {
+    @media (min-width: map.get($breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: $font-size-base;
+  color: $text-color;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: $primary-color;
+
+  &__logo {
+    color: #fff;
+    font-size: $font-size-large;
+    text-decoration: none;
+  }
+
+  &__nav {
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      @include respond-to(mobile) { flex-direction: row; gap: 16px; }
+    }
+
+    a {
+      color: #fff;
+      text-decoration: none;
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  @include respond-to(tablet) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.news {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 16px;
+
+  .card {
+    padding: 16px;
+    background: $secondary-color;
+
+    h2 { color: $primary-color; font-size: $font-size-large; }
+  }
+
+  @include respond-to(tablet) { grid-template-columns: 1fr 1fr; }
+  @include respond-to(desktop) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.footer {
+  padding: 16px;
+  text-align: center;
+  background: $secondary-color;
+}
