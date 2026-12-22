@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Trivia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="sr-only skip" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#trivia">Trivia</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#scores">Scores</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home">
+      <h1>World Trivia</h1>
+      <p>World Trivia is a place to test what you know about the world. Read surprising facts, pick a category and compare your score with other players.</p>
+    </section>
+
+    <section id="trivia">
+      <h2>Trivia</h2>
+      <article id="space" class="card">
+        <img src="images/space.svg" alt="Illustration of a ringed planet" width="150" height="100">
+        <div>
+          <h3>Space</h3>
+          <p>A day on Venus is longer than its year.</p>
+        </div>
+      </article>
+      <article id="history" class="card">
+        <img src="images/history.svg" alt="Illustration of an ancient temple with columns" width="150" height="100">
+        <div>
+          <h3>History</h3>
+          <p>Oxford University is older than the Aztec city of Tenochtitlan.</p>
+        </div>
+      </article>
+      <article id="nature" class="card">
+        <img src="images/nature.svg" alt="Illustration of mountains under the sun" width="150" height="100">
+        <div>
+          <h3>Nature</h3>
+          <p>Octopuses have three hearts.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="categories">
+      <h2>Categories</h2>
+      <ul>
+        <li><a href="#space">Space</a></li>
+        <li><a href="#history">History</a></li>
+        <li><a href="#nature">Nature</a></li>
+      </ul>
+    </section>
+
+    <section id="scores">
+      <h2>Scores</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Scores table">
+        <table>
+          <caption class="sr-only">Top players</caption>
+          <thead>
+            <tr><th scope="col">Rank</th><th scope="col">Name</th><th scope="col">Score</th><th scope="col">Country</th><th scope="col">Category</th><th scope="col">Date</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Olena K.</td><td>980</td><td>Ukraine</td><td>Space</td><td><time datetime="2026-12-14">14.12.2026</time></td></tr>
+            <tr><td>2</td><td>Mark T.</td><td>945</td><td>Canada</td><td>History</td><td><time datetime="2026-12-10">10.12.2026</time></td></tr>
+            <tr><td>3</td><td>Sofia R.</td><td>910</td><td>Spain</td><td>Nature</td><td><time datetime="2026-12-08">08.12.2026</time></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="subscribe">
+      <h2>Subscribe</h2>
+      <p>Get one new puzzle every day.</p>
+      <button type="button" class="pulse">Subscribe to Puzzle of the Day</button>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a question or a fact to share? Write to us.</p>
+      <form action="#" method="get">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Trivia</p>
+  </footer>
+</body>
+</html>
